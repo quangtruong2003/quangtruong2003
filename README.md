@@ -11,12 +11,12 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="profile/cards/stats-dark.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="profile/cards/stats-light.svg#still"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Contribution year: Commits 1,704, PRs 151, Issues 27, Public repositories: Stars 157, Repos 32."></picture>
-  <picture><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="profile/cards/languages-dark.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="profile/cards/languages-light.svg#still"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages by code size in public, non-fork repositories: Kotlin 33%, PHP 14%, TypeScript 14%, Java 11%, JavaScript 8%, Other 20%"></picture>
+  <picture><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="profile/cards/stats-dark.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="profile/cards/stats-light.svg#still"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Contribution year: Commits 1,725, PRs 159, Issues 28, Public repositories: Stars 157, Repos 32."></picture>
+  <picture><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="profile/cards/languages-dark.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="profile/cards/languages-light.svg#still"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages by code size in public, non-fork repositories: Kotlin 32%, PHP 15%, TypeScript 14%, Java 11%, JavaScript 8%, Other 20%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="profile/cards/streak-dark.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="profile/cards/streak-light.svg#still"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contributions. Total: 1,905 (Dec 28, 2025 – Dec 29, 2026). Current streak: 5 (Dec 25 – Dec 29, 2026). Longest streak: 12 (Aug 23 – Sep 3, 2026)"></picture>
+  <picture><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="profile/cards/streak-dark.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="profile/cards/streak-light.svg#still"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contributions. Total: 1,935 (Dec 28, 2025 – Dec 30, 2026). Current streak: 6 (Dec 25 – Dec 30, 2026). Longest streak: 12 (Aug 23 – Sep 3, 2026)"></picture>
 </p>
 
 <p align="center">
